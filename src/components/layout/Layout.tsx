@@ -10,8 +10,16 @@ function useScrollManager() {
   useEffect(() => {
     if (hash) {
       const id = decodeURIComponent(hash.slice(1))
-      // wait a frame so the target page has rendered
-      requestAnimationFrame(() => document.getElementById(id)?.scrollIntoView({ block: 'start' }))
+      // the target page may still be loading: retry for up to ~3 seconds
+      let frame = 0
+      let raf = 0
+      const tryScroll = () => {
+        const el = document.getElementById(id)
+        if (el) el.scrollIntoView({ block: 'start' })
+        else if (frame++ < 180) raf = requestAnimationFrame(tryScroll)
+      }
+      raf = requestAnimationFrame(tryScroll)
+      return () => cancelAnimationFrame(raf)
     } else {
       window.scrollTo({ top: 0 })
     }
