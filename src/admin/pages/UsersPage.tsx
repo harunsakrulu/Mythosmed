@@ -17,7 +17,7 @@ interface Issued {
 function CredentialCard({ issued, onClose }: { issued: Issued; onClose: () => void }) {
   const { t } = useTranslation()
   const [copied, setCopied] = useState(false)
-  const text = `${t('admin.users.username')}: ${issued.user.username}\n${t('admin.users.password')}: ${issued.password}\n${location.origin}/admin/login`
+  const text = `${t('admin.users.username')}: ${issued.user.username}\n${t('admin.users.password')}: ${issued.password}\n${location.origin}${location.pathname}#/admin/login`
   return (
     <div className="space-y-4">
       <Notice tone="success">{t('admin.users.issuedNotice', { name: issued.user.displayName })}</Notice>

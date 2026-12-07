@@ -1,5 +1,6 @@
 import { CalendarDays, Compass, Newspaper } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
+import { Link } from 'react-router'
 import { PageHero } from '../components/content/PageHero'
 import { GalleryCard, PostCard } from '../components/content/PublicCards'
 import { Container } from '../components/ui/Section'
@@ -21,9 +22,9 @@ export default function PhasesPage() {
       <PageHero icon={Compass} title={t('nav.phases')} intro={t('pages.phases.intro')}>
         <nav aria-label={t('nav.phases')} className="mt-8 flex flex-wrap justify-center gap-2">
           {phases.map((p) => (
-            <a key={p.id} href={`#${p.id}`} className="rounded-full bg-white px-4 py-2 text-sm font-semibold text-navy ring-1 ring-navy/10 hover:bg-ivory">
+            <Link key={p.id} to={`/phases#${p.id}`} className="rounded-full bg-white px-4 py-2 text-sm font-semibold text-navy ring-1 ring-navy/10 hover:bg-ivory">
               {p.number}. {t(`phases.items.${p.key}.title`)}
-            </a>
+            </Link>
           ))}
         </nav>
       </PageHero>

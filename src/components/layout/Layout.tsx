@@ -25,12 +25,19 @@ export function Layout() {
     <div className="flex min-h-svh flex-col">
       <a
         href="#main"
+        onClick={(e) => {
+          // with hash-based routing a plain #main link would change the page
+          e.preventDefault()
+          const main = document.getElementById('main')
+          main?.focus()
+          main?.scrollIntoView()
+        }}
         className="sr-only z-[70] rounded-full bg-navy px-4 py-2 text-ivory focus:not-sr-only focus:fixed focus:top-3 focus:left-3"
       >
         {t('nav.skip')}
       </a>
       <Navbar />
-      <main id="main" className="flex-1">
+      <main id="main" tabIndex={-1} className="flex-1 outline-none">
         <Outlet />
       </main>
       <Footer />
