@@ -1,0 +1,472 @@
+{
+  "brand": {
+    "short": "Sailing with Ulysses",
+    "subtitle": "An Intercultural Journey Between Türkiye and Italy"
+  },
+  "nav": {
+    "home": "Home",
+    "journey": "The Journey",
+    "phases": "Project Phases",
+    "gallery": "Student Gallery",
+    "library": "Digital Library",
+    "about": "About the Project",
+    "explore": "Explore Journey",
+    "language": "Language",
+    "main": "Main navigation",
+    "homeAria": "Sailing with Ulysses — home",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "skip": "Skip to content",
+    "login": "Teacher & student login"
+  },
+  "languages": {
+    "en": "English",
+    "it": "Italian",
+    "tr": "Turkish",
+    "es": "Spanish"
+  },
+  "hero": {
+    "title": "From the Dardanelles to the Gulf of Naples",
+    "subtitle": "Sailing with Ulysses, Troy and Partenope",
+    "description": "Two countries. Four languages. One Mediterranean journey. Discover the myths, geography, history, and creativity connecting students from Türkiye and Italy.",
+    "ctaJourney": "Explore Our Journey",
+    "ctaProject": "Discover the Project",
+    "italy": "Italy",
+    "turkiye": "Türkiye",
+    "languagesLabel": "Working languages",
+    "naples": "Gulf of Naples",
+    "troy": "Troy · Dardanelles",
+    "sea": "Mediterranean Sea",
+    "illustrationAlt": "Illustration of Ulysses' ship sailing along a dotted route across the Mediterranean, from the walls of Troy and the wooden horse near the Dardanelles to Mount Vesuvius and the Gulf of Naples, where a seashell recalls the Siren Partenope."
+  },
+  "welcome": {
+    "eyebrow": "Welcome to our journey",
+    "title": "Welcome, Young Explorers!",
+    "description": "Together, we will travel through mythology, discover new cultures, learn languages, and explore the Mediterranean world.",
+    "slowSoft": "Slow & Soft learning"
+  },
+  "stats": {
+    "title": "Project at a glance",
+    "countries": "Partner countries",
+    "languages": "Working languages",
+    "groups": "Student groups",
+    "students": "Participating students"
+  },
+  "phases": {
+    "eyebrow": "Our route",
+    "title": "Our Five Project Phases",
+    "description": "Five stops on one voyage: from the shores of Troy to the Gulf of Naples, and home again with a book of our own.",
+    "phase": "Phase",
+    "explore": "Explore Phase",
+    "items": {
+      "p1": {
+        "title": "Geography and Mythology",
+        "desc": "Meet the partner schools, discover the geography of the Dardanelles and Naples, and explore the route of Ulysses."
+      },
+      "p2": {
+        "title": "Troy and the Wooden Horse",
+        "desc": "Discover the Trojan story, build a multilingual audio vocabulary resource, and begin the physical Trojan Horse model and digital storyboard."
+      },
+      "p3": {
+        "title": "Siren Partenope and Naples",
+        "desc": "Explore the legend of Partenope through drawings, artistic creations, storytelling, and role-play."
+      },
+      "p4": {
+        "title": "Competitions and Digital Animation",
+        "desc": "Enjoy multilingual memory games and quizzes, and complete the Trojan Horse digital animation."
+      },
+      "p5": {
+        "title": "Final Celebration and E-Book",
+        "desc": "Celebrate the collaborative journey, share the results, and prepare the final multimedia e-book."
+      }
+    }
+  },
+  "groups": {
+    "eyebrow": "Our crew",
+    "title": "Meet Our Student Groups",
+    "description": "Three groups of different ages sail together, each with its own role on the voyage.",
+    "group": "Group",
+    "items": {
+      "a": {
+        "name": "Young Explorers",
+        "age": "Under 10 years",
+        "audience": "Primary school students.",
+        "listLabel": "Learning activities",
+        "activities": [
+          "Illustrated vocabulary",
+          "Simple English introductions",
+          "Multilingual postcards",
+          "Artistic activities",
+          "Memory games",
+          "Storytelling"
+        ]
+      },
+      "b": {
+        "name": "Mediterranean Discoverers",
+        "age": "12–13 years",
+        "audience": "Middle school students in Italy and 9th-grade students in Türkiye.",
+        "listLabel": "Learning activities",
+        "activities": [
+          "Geographical research",
+          "Multilingual dictionaries",
+          "Interactive maps",
+          "Dialogues",
+          "Quizzes",
+          "Collaborative digital storytelling"
+        ]
+      },
+      "c": {
+        "name": "Creative STEAM Team",
+        "age": "3–4 senior students",
+        "audience": "A special group of senior students.",
+        "listLabel": "Responsibilities",
+        "activities": [
+          "Physical Trojan Horse model",
+          "Digital storyboard",
+          "Digital animation"
+        ]
+      }
+    }
+  },
+  "partners": {
+    "eyebrow": "Two shores, one project",
+    "title": "Our International Partners",
+    "description": "Schools in Naples and Çerkezköy, connected across the Mediterranean.",
+    "italy": "Italy",
+    "turkiye": "Türkiye",
+    "founding": "Founding / Co-designing Partner School",
+    "partner1": "Partner School 1",
+    "partner2": "Partner School 2",
+    "school": "School",
+    "teacher": "Responsible teacher",
+    "officialPending": "Official school name: to be added",
+    "pendingNote": "information to be confirmed by the partner schools",
+    "partner3": "Partner School 3"
+  },
+  "goals": {
+    "eyebrow": "Why we sail",
+    "title": "Educational Goals",
+    "description": "What students and teachers will gain along the way.",
+    "items": {
+      "multilingual": {
+        "title": "Multilingual development",
+        "desc": "Using English, Italian, Turkish and Spanish in real communication."
+      },
+      "awareness": {
+        "title": "Geographical and historical awareness",
+        "desc": "Understanding the places, myths and history that link the two shores."
+      },
+      "steam": {
+        "title": "Peer learning and STEAM creativity",
+        "desc": "Students of different ages learning from each other while building and creating."
+      },
+      "collaboration": {
+        "title": "Intercultural collaboration",
+        "desc": "Cooperation between students and teachers of partner schools."
+      }
+    }
+  },
+  "showcase": {
+    "eyebrow": "On the horizon",
+    "title": "Final Project Showcase",
+    "description": "The outputs our students will create during the project. Each one will appear here when it is ready.",
+    "items": {
+      "map": {
+        "title": "Interactive Ulysses Route Map",
+        "desc": "An explorable map of the voyage from the Dardanelles to Naples."
+      },
+      "dictionary": {
+        "title": "Multilingual Audio Dictionary",
+        "desc": "Key words in four languages, recorded by the students."
+      },
+      "model": {
+        "title": "Trojan Horse Physical Model",
+        "desc": "A model of the wooden horse built by the STEAM team."
+      },
+      "comic": {
+        "title": "Partenope Digital Comic",
+        "desc": "The legend of the Siren Partenope told in pictures."
+      },
+      "animation": {
+        "title": "Trojan Horse Animation",
+        "desc": "A digital animation created from the students' storyboard."
+      },
+      "ebook": {
+        "title": "Final Multimedia E-Book",
+        "desc": "The whole journey collected in one shared book."
+      }
+    }
+  },
+  "pages": {
+    "placeholder": "This section will be built in a later stage of the project. Its content will be added together with the partner schools.",
+    "back": "Back to home",
+    "journey": {
+      "intro": "The interactive journey map from the Dardanelles to the Gulf of Naples."
+    },
+    "phases": {
+      "intro": "Detailed pages for each of the five project phases."
+    },
+    "gallery": {
+      "intro": "Drawings, models and creations made by our students."
+    },
+    "library": {
+      "intro": "The audio dictionary, stories and the final e-book."
+    },
+    "about": {
+      "intro": "The aims, partners and story behind this eTwinning project."
+    }
+  },
+  "common": {
+    "comingSoon": "Coming soon",
+    "toBeAdded": "To be added"
+  },
+  "footer": {
+    "description": "A cultural, geographical, historical and mythological journey connecting students from Türkiye and Italy.",
+    "explore": "Explore",
+    "countries": "Partner countries",
+    "languages": "Working languages",
+    "rights": "Project partners"
+  },
+  "content": {
+    "openImage": "Open image: {{title}}",
+    "noCaption": "No caption",
+    "readMore": "Read more",
+    "showLess": "Show less",
+    "readStory": "Read the story",
+    "download": "Open / download",
+    "filterByPhase": "Filter by phase",
+    "allPhases": "All phases",
+    "galleryEmpty": "No works published yet",
+    "libraryEmpty": "The library is still empty",
+    "emptyHint": "Students' work will appear here after a teacher approves it.",
+    "phaseEmpty": "No news or works for this phase yet.",
+    "latestEyebrow": "From the journey",
+    "latestTitle": "Latest from Our Classrooms",
+    "libraryGroups": {
+      "audio": "Audio dictionary",
+      "story": "Stories",
+      "ebook": "E-books",
+      "document": "Documents and resources"
+    }
+  },
+  "admin": {
+    "title": "Project Panel",
+    "viewSite": "View site",
+    "logout": "Log out",
+    "demoNotice": "Demo mode: content is saved only in this browser on this computer. Other people cannot see it yet.",
+    "nav": {
+      "label": "Panel navigation",
+      "dashboard": "Overview",
+      "gallery": "Gallery",
+      "post": "Phase news",
+      "posts": "Phase news",
+      "library": "Library",
+      "review": "Approvals",
+      "users": "Users",
+      "settings": "Site settings"
+    },
+    "status": {
+      "pending": "Waiting for approval",
+      "approved": "Published",
+      "rejected": "Sent back"
+    },
+    "roles": {
+      "teacher": "Teacher",
+      "student": "Student"
+    },
+    "types": {
+      "gallery": "Gallery",
+      "post": "Phase news",
+      "library": "Library"
+    },
+    "libraryKinds": {
+      "audio": "Audio recording",
+      "story": "Story",
+      "ebook": "E-book",
+      "document": "Document"
+    },
+    "common": {
+      "close": "Close",
+      "cancel": "Cancel",
+      "saving": "Saving…",
+      "save": "Save",
+      "edit": "Edit",
+      "delete": "Delete",
+      "confirmDelete": "Delete “{{title}}”? This cannot be undone.",
+      "copy": "Copy",
+      "copied": "Copied",
+      "done": "Done",
+      "actions": "Actions"
+    },
+    "errors": {
+      "invalid_credentials": "Username or password is incorrect.",
+      "forbidden": "You do not have permission for this.",
+      "username_taken": "This username is already in use.",
+      "not_found": "This item no longer exists.",
+      "file_too_large": "The file is too large.",
+      "weak_password": "The password must be at least 6 characters.",
+      "generic": "Something went wrong. Please try again."
+    },
+    "login": {
+      "title": "Log in",
+      "description": "Teachers and students of the partner schools can log in here to add content to the website.",
+      "setupTitle": "Create the first teacher account",
+      "setupDescription": "No accounts exist yet. The first account is a teacher account; it can then create accounts for other teachers and students.",
+      "setupSubmit": "Create account",
+      "submit": "Log in",
+      "forgot": "Forgot your password? Ask your teacher to reset it."
+    },
+    "users": {
+      "displayName": "Display name",
+      "displayNameHint": "Shown on the website. For students, use the first name only.",
+      "username": "Username",
+      "usernameHint": "3–32 characters: letters, numbers, dot, dash.",
+      "password": "Password",
+      "passwordHint": "At least 6 characters.",
+      "country": "Country",
+      "group": "Student group",
+      "groupCountry": "Group / country",
+      "role": "Role",
+      "generate": "Generate a new password",
+      "create": "Create account",
+      "new": "New account",
+      "description": "Create accounts for students and teachers. Students do not need an email address.",
+      "empty": "No accounts yet",
+      "you": "you",
+      "resetPassword": "Reset password",
+      "confirmReset": "Create a new password for {{name}}? The old password will stop working.",
+      "confirmDelete": "Delete the account of {{name}}? Their published work stays on the site.",
+      "issuedTitle": "Login details",
+      "issuedNotice": "Give these details to {{name}}. The password is shown only now."
+    },
+    "form": {
+      "studentNotice": "Your work will appear on the website after a teacher approves it.",
+      "libraryKind": "Type",
+      "title": "Title",
+      "body": {
+        "gallery": "Caption",
+        "post": "Text",
+        "library": "Description or story text"
+      },
+      "bodyHint": {
+        "gallery": "Describe the work in one or two sentences.",
+        "post": "What did we do? What did we learn?",
+        "library": "For a story, write the full text here."
+      },
+      "phase": "Project phase",
+      "noPhase": "Not linked to a phase",
+      "language": "Language",
+      "multilingual": "Several languages",
+      "file": {
+        "gallery": "Picture",
+        "post": "Cover picture (optional)",
+        "library": "File"
+      },
+      "currentFile": "Current file: {{name}}. Choose a new file only to replace it.",
+      "fileHint": "Up to {{mb}} MB.",
+      "chooseFile": "Choose a file…",
+      "fileMissing": "Please choose a file.",
+      "privacy": "Do not upload photos where students' faces can be recognised unless the school has permission from their families.",
+      "publish": "Publish",
+      "submitForReview": "Send for approval"
+    },
+    "content": {
+      "teacherIntro": {
+        "gallery": "Drawings, photos of models and other student works. Your uploads are published straight away.",
+        "post": "News and activity reports for each project phase.",
+        "library": "Audio recordings, stories, e-books and resources."
+      },
+      "studentIntro": {
+        "gallery": "Upload your drawings and photos of your work. Your teacher will check them before they appear on the website.",
+        "post": "Write about what you did in the project. Your teacher will check it before it is published.",
+        "library": "Add your audio recordings and stories. Your teacher will check them before they are published."
+      },
+      "new": {
+        "gallery": "Add a work",
+        "post": "Write news",
+        "library": "Add to library"
+      },
+      "filter": "Filter by status",
+      "all": "All",
+      "empty": "Nothing here yet",
+      "emptyHint": {
+        "gallery": "Add the first drawing or photo.",
+        "post": "Write the first news item.",
+        "library": "Add the first recording or story."
+      }
+    },
+    "review": {
+      "approve": "Approve",
+      "reject": "Send back",
+      "approvePublish": "Approve and publish",
+      "sendBack": "Send back to student",
+      "feedback": "Teacher's note",
+      "feedbackHint": "Tell the student what to change. They will see this note.",
+      "feedbackPrompt": "Note for the student (what should be changed?)",
+      "pendingCount_one": "{{count}} item is waiting for approval",
+      "pendingCount_other": "{{count}} items are waiting for approval",
+      "description": "Student work waits here until a teacher approves it.",
+      "emptyTitle": "All caught up!",
+      "emptyHint": "There is nothing waiting for approval.",
+      "noFile": "No file attached"
+    },
+    "dashboard": {
+      "hello": "Hello, {{name}}!",
+      "teacherIntro": "Manage the website: approve student work, add news and keep the project information up to date.",
+      "studentIntro": "Share your work with our partners in Türkiye and Italy.",
+      "all": {
+        "pending": "waiting for approval",
+        "approved": "published items",
+        "rejected": "sent back"
+      },
+      "mine": {
+        "pending": "of my works are waiting",
+        "approved": "of my works are published",
+        "rejected": "of my works were sent back"
+      },
+      "goReview": "Review now",
+      "feedbackTitle": "Notes from your teacher",
+      "quick": "Quick actions",
+      "actions": {
+        "gallery": "Drawings and photos",
+        "posts": "News for each phase",
+        "library": "Recordings and stories",
+        "users": "Student and teacher accounts",
+        "settings": "Schools, teachers and dates"
+      },
+      "rightsTitle": "What you can do",
+      "rights": {
+        "teacher": [
+          "Add content that is published straight away",
+          "Approve or send back student work",
+          "Edit or delete any content",
+          "Create accounts and reset passwords",
+          "Edit schools, teachers and phase dates"
+        ],
+        "student": [
+          "Add drawings, photos, news and recordings",
+          "Your work is published after a teacher approves it",
+          "Edit or delete your work until it is approved",
+          "See your teacher's notes"
+        ]
+      }
+    },
+    "settings": {
+      "description": "Project information shown on the website. Only teachers can change it.",
+      "saved": "Saved. The website is updated.",
+      "calendar": "Phase dates",
+      "calendarHint": "These dates appear on the homepage timeline.",
+      "year": "Year (optional)",
+      "yearHint": "Leave empty to show dates without a year.",
+      "day": "Day",
+      "month": "Month",
+      "location": "City / region",
+      "schoolRole": "Role",
+      "removeSchool": "Remove school",
+      "confirmRemoveSchool": "Remove this school from the list?",
+      "schoolName": "Official school name",
+      "emptyHint": "Leave empty to show “To be added”.",
+      "addSchool": "Add school"
+    }
+  }
+}

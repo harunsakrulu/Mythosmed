@@ -1,0 +1,472 @@
+{
+  "brand": {
+    "short": "Ulysses ile Yelken Açmak",
+    "subtitle": "Türkiye ile İtalya Arasında Kültürlerarası Bir Yolculuk"
+  },
+  "nav": {
+    "home": "Ana Sayfa",
+    "journey": "Yolculuk",
+    "phases": "Proje Aşamaları",
+    "gallery": "Öğrenci Galerisi",
+    "library": "Dijital Kütüphane",
+    "about": "Proje Hakkında",
+    "explore": "Yolculuğu Keşfet",
+    "language": "Dil",
+    "main": "Ana menü",
+    "homeAria": "Ulysses ile Yelken Açmak — ana sayfa",
+    "openMenu": "Menüyü aç",
+    "closeMenu": "Menüyü kapat",
+    "skip": "İçeriğe geç",
+    "login": "Öğretmen ve öğrenci girişi"
+  },
+  "languages": {
+    "en": "İngilizce",
+    "it": "İtalyanca",
+    "tr": "Türkçe",
+    "es": "İspanyolca"
+  },
+  "hero": {
+    "title": "Çanakkale Boğazı'ndan Napoli Körfezi'ne",
+    "subtitle": "Ulysses, Truva ve Partenope ile Yelken Açmak",
+    "description": "İki ülke. Dört dil. Tek bir Akdeniz yolculuğu. Türkiye ve İtalya'daki öğrencileri birbirine bağlayan mitleri, coğrafyayı, tarihi ve yaratıcılığı keşfedin.",
+    "ctaJourney": "Yolculuğumuzu Keşfedin",
+    "ctaProject": "Projeyi Tanıyın",
+    "italy": "İtalya",
+    "turkiye": "Türkiye",
+    "languagesLabel": "Çalışma dilleri",
+    "naples": "Napoli Körfezi",
+    "troy": "Truva · Çanakkale",
+    "sea": "Akdeniz",
+    "illustrationAlt": "Ulysses'in gemisinin, Çanakkale Boğazı yakınındaki Truva surları ve tahta attan Vezüv Yanardağı'na ve Napoli Körfezi'ne uzanan noktalı bir rota boyunca Akdeniz'de yol aldığı illüstrasyon; körfezdeki deniz kabuğu Siren Partenope'yi hatırlatıyor."
+  },
+  "welcome": {
+    "eyebrow": "Yolculuğumuza hoş geldiniz",
+    "title": "Hoş geldiniz, Genç Kâşifler!",
+    "description": "Birlikte mitolojinin içinden geçecek, yeni kültürler keşfedecek, diller öğrenecek ve Akdeniz dünyasını tanıyacağız.",
+    "slowSoft": "Yavaş ve Yumuşak öğrenme"
+  },
+  "stats": {
+    "title": "Bir bakışta proje",
+    "countries": "Ortak ülke",
+    "languages": "Çalışma dili",
+    "groups": "Öğrenci grubu",
+    "students": "Katılımcı öğrenci"
+  },
+  "phases": {
+    "eyebrow": "Rotamız",
+    "title": "Projemizin Beş Aşaması",
+    "phase": "Aşama",
+    "explore": "Aşamayı Keşfet",
+    "description": "Tek bir yolculukta beş durak: Truva kıyılarından Napoli Körfezi'ne, ve kendi kitabımızla eve dönüş.",
+    "items": {
+      "p1": {
+        "title": "Coğrafya ve Mitoloji",
+        "desc": "Ortak okullarla tanışın, Çanakkale Boğazı ve Napoli'nin coğrafyasını keşfedin ve Ulysses'in rotasını inceleyin."
+      },
+      "p2": {
+        "title": "Truva ve Tahta At",
+        "desc": "Truva hikâyesini keşfedin, çok dilli sesli bir kelime kaynağı oluşturun ve Truva Atı fiziksel modeline ve dijital hikâye taslağına başlayın."
+      },
+      "p3": {
+        "title": "Siren Partenope ve Napoli",
+        "desc": "Partenope efsanesini çizimler, sanatsal çalışmalar, hikâye anlatımı ve canlandırmalarla keşfedin."
+      },
+      "p4": {
+        "title": "Yarışmalar ve Dijital Animasyon",
+        "desc": "Çok dilli hafıza oyunları ve bilgi yarışmalarının tadını çıkarın, Truva Atı dijital animasyonunu tamamlayın."
+      },
+      "p5": {
+        "title": "Final Kutlaması ve E-Kitap",
+        "desc": "Ortak yolculuğumuzu kutlayın, sonuçları paylaşın ve son çoklu ortam e-kitabını hazırlayın."
+      }
+    }
+  },
+  "groups": {
+    "eyebrow": "Mürettebatımız",
+    "title": "Öğrenci Gruplarımızla Tanışın",
+    "group": "Grup",
+    "description": "Farklı yaşlardan üç grup birlikte yol alıyor; her birinin yolculukta kendine ait bir görevi var.",
+    "items": {
+      "a": {
+        "name": "Genç Kâşifler",
+        "age": "10 yaş altı",
+        "audience": "İlkokul öğrencileri.",
+        "listLabel": "Öğrenme etkinlikleri",
+        "activities": [
+          "Resimli kelime çalışmaları",
+          "Basit İngilizce tanışma cümleleri",
+          "Çok dilli kartpostallar",
+          "Sanat etkinlikleri",
+          "Hafıza oyunları",
+          "Hikâye anlatımı"
+        ]
+      },
+      "b": {
+        "name": "Akdeniz Kâşifleri",
+        "age": "12–13 yaş",
+        "audience": "İtalya'da ortaokul öğrencileri ve Türkiye'de 9. sınıf öğrencileri.",
+        "listLabel": "Öğrenme etkinlikleri",
+        "activities": [
+          "Coğrafi araştırma",
+          "Çok dilli sözlükler",
+          "Etkileşimli haritalar",
+          "Diyaloglar",
+          "Bilgi yarışmaları",
+          "Ortak dijital hikâye anlatımı"
+        ]
+      },
+      "c": {
+        "name": "Yaratıcı STEAM Ekibi",
+        "age": "3–4 son sınıf öğrencisi",
+        "audience": "Son sınıf öğrencilerinden oluşan özel bir grup.",
+        "listLabel": "Görevler",
+        "activities": [
+          "Truva Atı fiziksel modeli",
+          "Dijital hikâye taslağı (storyboard)",
+          "Dijital animasyon"
+        ]
+      }
+    }
+  },
+  "partners": {
+    "eyebrow": "İki kıyı, tek proje",
+    "title": "Uluslararası Ortaklarımız",
+    "italy": "İtalya",
+    "turkiye": "Türkiye",
+    "founding": "Kurucu / Ortak Tasarımcı Okul",
+    "partner1": "Ortak Okul 1",
+    "partner2": "Ortak Okul 2",
+    "school": "Okul",
+    "teacher": "Sorumlu öğretmen",
+    "officialPending": "Resmî okul adı: eklenecek",
+    "pendingNote": "ortak okullarca onaylanacak bilgiler",
+    "description": "Napoli ve Çerkezköy'deki okullar, Akdeniz üzerinden birbirine bağlanıyor.",
+    "partner3": "Ortak Okul 3"
+  },
+  "goals": {
+    "eyebrow": "Neden yola çıkıyoruz",
+    "title": "Eğitim Hedefleri",
+    "description": "Öğrencilerin ve öğretmenlerin bu yolculukta kazanacakları.",
+    "items": {
+      "multilingual": {
+        "title": "Çok dilli gelişim",
+        "desc": "İngilizce, İtalyanca, Türkçe ve İspanyolcayı gerçek iletişimde kullanmak."
+      },
+      "awareness": {
+        "title": "Coğrafi ve tarihî farkındalık",
+        "desc": "İki kıyıyı birbirine bağlayan yerleri, mitleri ve tarihi anlamak."
+      },
+      "steam": {
+        "title": "Akran öğrenmesi ve STEAM yaratıcılığı",
+        "desc": "Farklı yaşlardaki öğrencilerin üretirken birbirinden öğrenmesi."
+      },
+      "collaboration": {
+        "title": "Kültürlerarası iş birliği",
+        "desc": "Ortak okulların öğrencileri ve öğretmenleri arasında iş birliği."
+      }
+    }
+  },
+  "showcase": {
+    "eyebrow": "Ufukta",
+    "title": "Proje Ürünleri Vitrini",
+    "description": "Öğrencilerimizin proje boyunca hazırlayacağı ürünler. Her biri hazır olduğunda burada yer alacak.",
+    "items": {
+      "map": {
+        "title": "Etkileşimli Ulysses Rota Haritası",
+        "desc": "Çanakkale Boğazı'ndan Napoli'ye uzanan yolculuğun keşfedilebilir haritası."
+      },
+      "dictionary": {
+        "title": "Çok Dilli Sesli Sözlük",
+        "desc": "Öğrencilerin seslendirdiği, dört dilde anahtar kelimeler."
+      },
+      "model": {
+        "title": "Truva Atı Fiziksel Modeli",
+        "desc": "STEAM ekibinin yaptığı tahta at modeli."
+      },
+      "comic": {
+        "title": "Partenope Dijital Çizgi Romanı",
+        "desc": "Siren Partenope efsanesi, resimlerle anlatılıyor."
+      },
+      "animation": {
+        "title": "Truva Atı Animasyonu",
+        "desc": "Öğrencilerin hikâye taslağından üretilen dijital animasyon."
+      },
+      "ebook": {
+        "title": "Çoklu Ortam E-Kitabı",
+        "desc": "Tüm yolculuk, ortak bir kitapta bir araya geliyor."
+      }
+    }
+  },
+  "pages": {
+    "placeholder": "Bu bölüm projenin ilerleyen bir aşamasında hazırlanacak. İçeriği ortak okullarla birlikte eklenecek.",
+    "back": "Ana sayfaya dön",
+    "journey": {
+      "intro": "Çanakkale Boğazı'ndan Napoli Körfezi'ne uzanan etkileşimli yolculuk haritası."
+    },
+    "phases": {
+      "intro": "Beş proje aşamasının her biri için ayrıntılı sayfalar."
+    },
+    "gallery": {
+      "intro": "Öğrencilerimizin çizimleri, modelleri ve eserleri."
+    },
+    "library": {
+      "intro": "Sesli sözlük, hikâyeler ve final e-kitabı."
+    },
+    "about": {
+      "intro": "Bu eTwinning projesinin amaçları, ortakları ve hikâyesi."
+    }
+  },
+  "common": {
+    "comingSoon": "Çok yakında",
+    "toBeAdded": "Eklenecek"
+  },
+  "footer": {
+    "explore": "Keşfet",
+    "countries": "Ortak ülkeler",
+    "languages": "Çalışma dilleri",
+    "rights": "Proje ortakları",
+    "description": "Türkiye ve İtalya'daki öğrencileri birbirine bağlayan kültürel, coğrafi, tarihî ve mitolojik bir yolculuk."
+  },
+  "content": {
+    "openImage": "Görseli aç: {{title}}",
+    "noCaption": "Açıklama yok",
+    "readMore": "Devamını oku",
+    "showLess": "Daha az göster",
+    "readStory": "Hikâyeyi oku",
+    "download": "Aç / indir",
+    "filterByPhase": "Aşamaya göre filtrele",
+    "allPhases": "Tüm aşamalar",
+    "galleryEmpty": "Henüz yayınlanmış çalışma yok",
+    "libraryEmpty": "Kütüphane henüz boş",
+    "emptyHint": "Öğrenci çalışmaları öğretmen onayından sonra burada görünecek.",
+    "phaseEmpty": "Bu aşama için henüz haber ya da çalışma yok.",
+    "latestEyebrow": "Yolculuktan",
+    "latestTitle": "Sınıflarımızdan Son Haberler",
+    "libraryGroups": {
+      "audio": "Sesli sözlük",
+      "story": "Hikâyeler",
+      "ebook": "E-kitaplar",
+      "document": "Belgeler ve kaynaklar"
+    }
+  },
+  "admin": {
+    "title": "Proje Paneli",
+    "viewSite": "Siteyi görüntüle",
+    "logout": "Çıkış yap",
+    "demoNotice": "Demo modu: içerikler yalnızca bu bilgisayardaki bu tarayıcıda saklanır. Diğer kişiler henüz göremez.",
+    "nav": {
+      "label": "Panel menüsü",
+      "dashboard": "Genel bakış",
+      "gallery": "Galeri",
+      "post": "Aşama haberleri",
+      "posts": "Aşama haberleri",
+      "library": "Kütüphane",
+      "review": "Onaylar",
+      "users": "Kullanıcılar",
+      "settings": "Site ayarları"
+    },
+    "status": {
+      "pending": "Onay bekliyor",
+      "approved": "Yayında",
+      "rejected": "Geri gönderildi"
+    },
+    "roles": {
+      "teacher": "Öğretmen",
+      "student": "Öğrenci"
+    },
+    "types": {
+      "gallery": "Galeri",
+      "post": "Aşama haberi",
+      "library": "Kütüphane"
+    },
+    "libraryKinds": {
+      "audio": "Ses kaydı",
+      "story": "Hikâye",
+      "ebook": "E-kitap",
+      "document": "Belge"
+    },
+    "common": {
+      "close": "Kapat",
+      "cancel": "Vazgeç",
+      "saving": "Kaydediliyor…",
+      "save": "Kaydet",
+      "edit": "Düzenle",
+      "delete": "Sil",
+      "confirmDelete": "“{{title}}” silinsin mi? Bu işlem geri alınamaz.",
+      "copy": "Kopyala",
+      "copied": "Kopyalandı",
+      "done": "Tamam",
+      "actions": "İşlemler"
+    },
+    "errors": {
+      "invalid_credentials": "Kullanıcı adı veya şifre hatalı.",
+      "forbidden": "Bu işlem için yetkiniz yok.",
+      "username_taken": "Bu kullanıcı adı zaten kullanılıyor.",
+      "not_found": "Bu içerik artık mevcut değil.",
+      "file_too_large": "Dosya çok büyük.",
+      "weak_password": "Şifre en az 6 karakter olmalı.",
+      "generic": "Bir sorun oluştu. Lütfen tekrar deneyin."
+    },
+    "login": {
+      "title": "Giriş yap",
+      "description": "Ortak okulların öğretmen ve öğrencileri buradan giriş yaparak siteye içerik ekleyebilir.",
+      "setupTitle": "İlk öğretmen hesabını oluşturun",
+      "setupDescription": "Henüz hiç hesap yok. İlk hesap bir öğretmen hesabıdır; bu hesapla diğer öğretmen ve öğrenci hesapları oluşturulur.",
+      "setupSubmit": "Hesabı oluştur",
+      "submit": "Giriş yap",
+      "forgot": "Şifrenizi mi unuttunuz? Öğretmeninizden sıfırlamasını isteyin."
+    },
+    "users": {
+      "displayName": "Görünen ad",
+      "displayNameHint": "Sitede görünür. Öğrenciler için yalnızca adını yazın.",
+      "username": "Kullanıcı adı",
+      "usernameHint": "3–32 karakter: harf, rakam, nokta, tire.",
+      "password": "Şifre",
+      "passwordHint": "En az 6 karakter.",
+      "country": "Ülke",
+      "group": "Öğrenci grubu",
+      "groupCountry": "Grup / ülke",
+      "role": "Rol",
+      "generate": "Yeni şifre üret",
+      "create": "Hesabı oluştur",
+      "new": "Yeni hesap",
+      "description": "Öğrenci ve öğretmen hesapları oluşturun. Öğrencilerin e-posta adresine ihtiyacı yoktur.",
+      "empty": "Henüz hesap yok",
+      "you": "siz",
+      "resetPassword": "Şifreyi sıfırla",
+      "confirmReset": "{{name}} için yeni şifre oluşturulsun mu? Eski şifre artık çalışmaz.",
+      "confirmDelete": "{{name}} hesabı silinsin mi? Yayınlanmış çalışmaları sitede kalır.",
+      "issuedTitle": "Giriş bilgileri",
+      "issuedNotice": "Bu bilgileri {{name}} adlı kullanıcıya verin. Şifre yalnızca şimdi gösteriliyor."
+    },
+    "form": {
+      "studentNotice": "Çalışman, öğretmeninin onayından sonra sitede görünecek.",
+      "libraryKind": "Tür",
+      "title": "Başlık",
+      "body": {
+        "gallery": "Açıklama",
+        "post": "Metin",
+        "library": "Açıklama veya hikâye metni"
+      },
+      "bodyHint": {
+        "gallery": "Çalışmayı bir iki cümleyle anlat.",
+        "post": "Ne yaptık? Ne öğrendik?",
+        "library": "Hikâye ise metnin tamamını buraya yaz."
+      },
+      "phase": "Proje aşaması",
+      "noPhase": "Bir aşamaya bağlı değil",
+      "language": "Dil",
+      "multilingual": "Birden fazla dil",
+      "file": {
+        "gallery": "Görsel",
+        "post": "Kapak görseli (isteğe bağlı)",
+        "library": "Dosya"
+      },
+      "currentFile": "Mevcut dosya: {{name}}. Değiştirmek istersen yeni dosya seç.",
+      "fileHint": "En fazla {{mb}} MB.",
+      "chooseFile": "Dosya seç…",
+      "fileMissing": "Lütfen bir dosya seçin.",
+      "privacy": "Okulun aileden izni yoksa öğrencilerin yüzünün tanınabildiği fotoğrafları yüklemeyin.",
+      "publish": "Yayınla",
+      "submitForReview": "Onaya gönder"
+    },
+    "content": {
+      "teacherIntro": {
+        "gallery": "Çizimler, model fotoğrafları ve diğer öğrenci çalışmaları. Sizin yüklediğiniz içerik hemen yayınlanır.",
+        "post": "Her proje aşaması için haberler ve etkinlik yazıları.",
+        "library": "Ses kayıtları, hikâyeler, e-kitaplar ve kaynaklar."
+      },
+      "studentIntro": {
+        "gallery": "Çizimlerini ve çalışmalarının fotoğraflarını yükle. Sitede görünmeden önce öğretmenin kontrol edecek.",
+        "post": "Projede yaptıklarını yaz. Yayınlanmadan önce öğretmenin kontrol edecek.",
+        "library": "Ses kayıtlarını ve hikâyelerini ekle. Yayınlanmadan önce öğretmenin kontrol edecek."
+      },
+      "new": {
+        "gallery": "Çalışma ekle",
+        "post": "Haber yaz",
+        "library": "Kütüphaneye ekle"
+      },
+      "filter": "Duruma göre filtrele",
+      "all": "Tümü",
+      "empty": "Burada henüz bir şey yok",
+      "emptyHint": {
+        "gallery": "İlk çizimi veya fotoğrafı ekle.",
+        "post": "İlk haberi yaz.",
+        "library": "İlk kaydı veya hikâyeyi ekle."
+      }
+    },
+    "review": {
+      "approve": "Onayla",
+      "reject": "Geri gönder",
+      "approvePublish": "Onayla ve yayınla",
+      "sendBack": "Öğrenciye geri gönder",
+      "feedback": "Öğretmen notu",
+      "feedbackHint": "Öğrenciye neyi değiştirmesi gerektiğini yazın. Bu notu görecek.",
+      "feedbackPrompt": "Öğrenciye not (neyi değiştirmeli?)",
+      "pendingCount_one": "{{count}} içerik onay bekliyor",
+      "pendingCount_other": "{{count}} içerik onay bekliyor",
+      "description": "Öğrenci çalışmaları öğretmen onaylayana kadar burada bekler.",
+      "emptyTitle": "Hepsi tamam!",
+      "emptyHint": "Onay bekleyen içerik yok.",
+      "noFile": "Dosya eklenmemiş"
+    },
+    "dashboard": {
+      "hello": "Merhaba, {{name}}!",
+      "teacherIntro": "Siteyi yönetin: öğrenci çalışmalarını onaylayın, haber ekleyin ve proje bilgilerini güncel tutun.",
+      "studentIntro": "Çalışmalarını Türkiye ve İtalya'daki ortaklarımızla paylaş.",
+      "all": {
+        "pending": "onay bekliyor",
+        "approved": "yayındaki içerik",
+        "rejected": "geri gönderildi"
+      },
+      "mine": {
+        "pending": "çalışmam onay bekliyor",
+        "approved": "çalışmam yayında",
+        "rejected": "çalışmam geri gönderildi"
+      },
+      "goReview": "Şimdi incele",
+      "feedbackTitle": "Öğretmeninden notlar",
+      "quick": "Hızlı işlemler",
+      "actions": {
+        "gallery": "Çizimler ve fotoğraflar",
+        "posts": "Her aşama için haberler",
+        "library": "Kayıtlar ve hikâyeler",
+        "users": "Öğrenci ve öğretmen hesapları",
+        "settings": "Okullar, öğretmenler ve tarihler"
+      },
+      "rightsTitle": "Neler yapabilirsiniz",
+      "rights": {
+        "teacher": [
+          "Hemen yayınlanan içerik eklemek",
+          "Öğrenci çalışmalarını onaylamak veya geri göndermek",
+          "Tüm içerikleri düzenlemek veya silmek",
+          "Hesap oluşturmak ve şifre sıfırlamak",
+          "Okul, öğretmen ve aşama tarihlerini düzenlemek"
+        ],
+        "student": [
+          "Çizim, fotoğraf, haber ve ses kaydı eklemek",
+          "Çalışman öğretmen onaylayınca yayınlanır",
+          "Onaylanana kadar çalışmanı düzenleyebilir veya silebilirsin",
+          "Öğretmeninin notlarını görmek"
+        ]
+      }
+    },
+    "settings": {
+      "description": "Sitede gösterilen proje bilgileri. Yalnızca öğretmenler değiştirebilir.",
+      "saved": "Kaydedildi. Site güncellendi.",
+      "calendar": "Aşama tarihleri",
+      "calendarHint": "Bu tarihler ana sayfadaki zaman çizelgesinde görünür.",
+      "year": "Yıl (isteğe bağlı)",
+      "yearHint": "Boş bırakırsanız tarihler yılsız gösterilir.",
+      "day": "Gün",
+      "month": "Ay",
+      "location": "Şehir / bölge",
+      "schoolRole": "Rol",
+      "removeSchool": "Okulu kaldır",
+      "confirmRemoveSchool": "Bu okul listeden kaldırılsın mı?",
+      "schoolName": "Resmî okul adı",
+      "emptyHint": "Boş bırakırsanız “Eklenecek” yazar.",
+      "addSchool": "Okul ekle"
+    }
+  }
+}

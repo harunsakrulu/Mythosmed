@@ -1,0 +1,472 @@
+{
+  "brand": {
+    "short": "In viaggio con Ulisse",
+    "subtitle": "Un viaggio interculturale tra Türkiye e Italia"
+  },
+  "nav": {
+    "home": "Home",
+    "journey": "Il Viaggio",
+    "phases": "Fasi del Progetto",
+    "gallery": "Galleria degli Studenti",
+    "library": "Biblioteca Digitale",
+    "about": "Il Progetto",
+    "explore": "Esplora il Viaggio",
+    "language": "Lingua",
+    "main": "Navigazione principale",
+    "homeAria": "In viaggio con Ulisse — home",
+    "openMenu": "Apri il menu",
+    "closeMenu": "Chiudi il menu",
+    "skip": "Vai al contenuto",
+    "login": "Accesso docenti e studenti"
+  },
+  "languages": {
+    "en": "Inglese",
+    "it": "Italiano",
+    "tr": "Turco",
+    "es": "Spagnolo"
+  },
+  "hero": {
+    "title": "Dai Dardanelli al Golfo di Napoli",
+    "subtitle": "In viaggio con Ulisse, Troia e Partenope",
+    "description": "Due paesi. Quattro lingue. Un unico viaggio nel Mediterraneo. Scopri i miti, la geografia, la storia e la creatività che uniscono gli studenti della Türkiye e dell'Italia.",
+    "ctaJourney": "Esplora il nostro viaggio",
+    "ctaProject": "Scopri il progetto",
+    "italy": "Italia",
+    "turkiye": "Türkiye",
+    "languagesLabel": "Lingue di lavoro",
+    "naples": "Golfo di Napoli",
+    "troy": "Troia · Dardanelli",
+    "sea": "Mar Mediterraneo",
+    "illustrationAlt": "Illustrazione della nave di Ulisse che naviga lungo una rotta tratteggiata nel Mediterraneo, dalle mura di Troia e dal cavallo di legno vicino ai Dardanelli fino al Vesuvio e al Golfo di Napoli, dove una conchiglia ricorda la Sirena Partenope."
+  },
+  "welcome": {
+    "eyebrow": "Benvenuti nel nostro viaggio",
+    "title": "Benvenuti, giovani esploratori!",
+    "description": "Insieme viaggeremo attraverso la mitologia, scopriremo nuove culture, impareremo le lingue ed esploreremo il mondo del Mediterraneo.",
+    "slowSoft": "Apprendimento Slow & Soft"
+  },
+  "stats": {
+    "title": "Il progetto in breve",
+    "countries": "Paesi partner",
+    "languages": "Lingue di lavoro",
+    "groups": "Gruppi di studenti",
+    "students": "Studenti partecipanti"
+  },
+  "phases": {
+    "eyebrow": "La nostra rotta",
+    "title": "Le cinque fasi del progetto",
+    "phase": "Fase",
+    "explore": "Esplora la fase",
+    "description": "Cinque tappe di un unico viaggio: dalle coste di Troia al Golfo di Napoli, e di nuovo a casa con un libro tutto nostro.",
+    "items": {
+      "p1": {
+        "title": "Geografia e mitologia",
+        "desc": "Conoscere le scuole partner, scoprire la geografia dei Dardanelli e di Napoli ed esplorare la rotta di Ulisse."
+      },
+      "p2": {
+        "title": "Troia e il cavallo di legno",
+        "desc": "Scoprire la storia di Troia, creare una risorsa audio di vocaboli multilingue e avviare il modello fisico del cavallo di Troia e lo storyboard digitale."
+      },
+      "p3": {
+        "title": "La Sirena Partenope e Napoli",
+        "desc": "Esplorare la leggenda di Partenope attraverso disegni, creazioni artistiche, narrazione e giochi di ruolo."
+      },
+      "p4": {
+        "title": "Gare e animazione digitale",
+        "desc": "Divertirsi con giochi di memoria e quiz multilingue e completare l'animazione digitale del cavallo di Troia."
+      },
+      "p5": {
+        "title": "Festa finale ed e-book",
+        "desc": "Celebrare il viaggio condiviso, presentare i risultati e preparare l'e-book multimediale finale."
+      }
+    }
+  },
+  "groups": {
+    "eyebrow": "Il nostro equipaggio",
+    "title": "I nostri gruppi di studenti",
+    "group": "Gruppo",
+    "description": "Tre gruppi di età diverse navigano insieme, ciascuno con il proprio ruolo nel viaggio.",
+    "items": {
+      "a": {
+        "name": "Giovani Esploratori",
+        "age": "Meno di 10 anni",
+        "audience": "Alunni della scuola primaria.",
+        "listLabel": "Attività di apprendimento",
+        "activities": [
+          "Vocaboli illustrati",
+          "Semplici presentazioni in inglese",
+          "Cartoline multilingue",
+          "Attività artistiche",
+          "Giochi di memoria",
+          "Narrazione"
+        ]
+      },
+      "b": {
+        "name": "Scopritori del Mediterraneo",
+        "age": "12–13 anni",
+        "audience": "Studenti della scuola secondaria di primo grado in Italia e del 9° anno in Türkiye.",
+        "listLabel": "Attività di apprendimento",
+        "activities": [
+          "Ricerca geografica",
+          "Dizionari multilingue",
+          "Mappe interattive",
+          "Dialoghi",
+          "Quiz",
+          "Storytelling digitale collaborativo"
+        ]
+      },
+      "c": {
+        "name": "Squadra creativa STEAM",
+        "age": "3–4 studenti degli ultimi anni",
+        "audience": "Un gruppo speciale di studenti degli ultimi anni.",
+        "listLabel": "Compiti",
+        "activities": [
+          "Modello fisico del cavallo di Troia",
+          "Storyboard digitale",
+          "Animazione digitale"
+        ]
+      }
+    }
+  },
+  "partners": {
+    "eyebrow": "Due sponde, un progetto",
+    "title": "I nostri partner internazionali",
+    "italy": "Italia",
+    "turkiye": "Türkiye",
+    "founding": "Scuola fondatrice / co-progettista",
+    "partner1": "Scuola partner 1",
+    "partner2": "Scuola partner 2",
+    "school": "Scuola",
+    "teacher": "Docente referente",
+    "officialPending": "Nome ufficiale della scuola: da aggiungere",
+    "pendingNote": "informazioni da confermare da parte delle scuole partner",
+    "description": "Scuole di Napoli e di Çerkezköy, unite attraverso il Mediterraneo.",
+    "partner3": "Scuola partner 3"
+  },
+  "goals": {
+    "eyebrow": "Perché navighiamo",
+    "title": "Obiettivi educativi",
+    "description": "Ciò che studenti e docenti porteranno con sé lungo il viaggio.",
+    "items": {
+      "multilingual": {
+        "title": "Sviluppo plurilingue",
+        "desc": "Usare inglese, italiano, turco e spagnolo in una comunicazione reale."
+      },
+      "awareness": {
+        "title": "Consapevolezza geografica e storica",
+        "desc": "Comprendere i luoghi, i miti e la storia che uniscono le due sponde."
+      },
+      "steam": {
+        "title": "Apprendimento tra pari e creatività STEAM",
+        "desc": "Studenti di età diverse che imparano gli uni dagli altri costruendo e creando."
+      },
+      "collaboration": {
+        "title": "Collaborazione interculturale",
+        "desc": "Cooperazione tra studenti e docenti delle scuole partner."
+      }
+    }
+  },
+  "showcase": {
+    "eyebrow": "All'orizzonte",
+    "title": "Vetrina finale del progetto",
+    "description": "I prodotti che i nostri studenti realizzeranno durante il progetto. Ognuno apparirà qui quando sarà pronto.",
+    "items": {
+      "map": {
+        "title": "Mappa interattiva della rotta di Ulisse",
+        "desc": "Una mappa esplorabile del viaggio dai Dardanelli a Napoli."
+      },
+      "dictionary": {
+        "title": "Dizionario audio multilingue",
+        "desc": "Parole chiave in quattro lingue, registrate dagli studenti."
+      },
+      "model": {
+        "title": "Modello fisico del cavallo di Troia",
+        "desc": "Un modello del cavallo di legno costruito dalla squadra STEAM."
+      },
+      "comic": {
+        "title": "Fumetto digitale di Partenope",
+        "desc": "La leggenda della Sirena Partenope raccontata per immagini."
+      },
+      "animation": {
+        "title": "Animazione del cavallo di Troia",
+        "desc": "Un'animazione digitale creata dallo storyboard degli studenti."
+      },
+      "ebook": {
+        "title": "E-book multimediale finale",
+        "desc": "L'intero viaggio raccolto in un unico libro condiviso."
+      }
+    }
+  },
+  "pages": {
+    "placeholder": "Questa sezione sarà realizzata in una fase successiva del progetto. I contenuti saranno aggiunti insieme alle scuole partner.",
+    "back": "Torna alla home",
+    "journey": {
+      "intro": "La mappa interattiva del viaggio dai Dardanelli al Golfo di Napoli."
+    },
+    "phases": {
+      "intro": "Pagine dettagliate per ciascuna delle cinque fasi del progetto."
+    },
+    "gallery": {
+      "intro": "Disegni, modelli e creazioni dei nostri studenti."
+    },
+    "library": {
+      "intro": "Il dizionario audio, le storie e l'e-book finale."
+    },
+    "about": {
+      "intro": "Gli obiettivi, i partner e la storia di questo progetto eTwinning."
+    }
+  },
+  "common": {
+    "comingSoon": "Prossimamente",
+    "toBeAdded": "Da aggiungere"
+  },
+  "footer": {
+    "explore": "Esplora",
+    "countries": "Paesi partner",
+    "languages": "Lingue di lavoro",
+    "rights": "Partner del progetto",
+    "description": "Un viaggio culturale, geografico, storico e mitologico che unisce studenti della Türkiye e dell'Italia."
+  },
+  "content": {
+    "openImage": "Apri l'immagine: {{title}}",
+    "noCaption": "Nessuna didascalia",
+    "readMore": "Leggi tutto",
+    "showLess": "Mostra meno",
+    "readStory": "Leggi la storia",
+    "download": "Apri / scarica",
+    "filterByPhase": "Filtra per fase",
+    "allPhases": "Tutte le fasi",
+    "galleryEmpty": "Nessun lavoro ancora pubblicato",
+    "libraryEmpty": "La biblioteca è ancora vuota",
+    "emptyHint": "I lavori degli studenti appariranno qui dopo l'approvazione di un docente.",
+    "phaseEmpty": "Ancora nessuna notizia o lavoro per questa fase.",
+    "latestEyebrow": "Dal viaggio",
+    "latestTitle": "Le ultime dalle nostre classi",
+    "libraryGroups": {
+      "audio": "Dizionario audio",
+      "story": "Storie",
+      "ebook": "E-book",
+      "document": "Documenti e risorse"
+    }
+  },
+  "admin": {
+    "title": "Pannello del progetto",
+    "viewSite": "Vai al sito",
+    "logout": "Esci",
+    "demoNotice": "Modalità demo: i contenuti sono salvati solo in questo browser su questo computer. Gli altri non possono ancora vederli.",
+    "nav": {
+      "label": "Menu del pannello",
+      "dashboard": "Panoramica",
+      "gallery": "Galleria",
+      "post": "Notizie delle fasi",
+      "posts": "Notizie delle fasi",
+      "library": "Biblioteca",
+      "review": "Approvazioni",
+      "users": "Utenti",
+      "settings": "Impostazioni del sito"
+    },
+    "status": {
+      "pending": "In attesa di approvazione",
+      "approved": "Pubblicato",
+      "rejected": "Rimandato indietro"
+    },
+    "roles": {
+      "teacher": "Docente",
+      "student": "Studente"
+    },
+    "types": {
+      "gallery": "Galleria",
+      "post": "Notizia di fase",
+      "library": "Biblioteca"
+    },
+    "libraryKinds": {
+      "audio": "Registrazione audio",
+      "story": "Storia",
+      "ebook": "E-book",
+      "document": "Documento"
+    },
+    "common": {
+      "close": "Chiudi",
+      "cancel": "Annulla",
+      "saving": "Salvataggio…",
+      "save": "Salva",
+      "edit": "Modifica",
+      "delete": "Elimina",
+      "confirmDelete": "Eliminare “{{title}}”? L'operazione non può essere annullata.",
+      "copy": "Copia",
+      "copied": "Copiato",
+      "done": "Fatto",
+      "actions": "Azioni"
+    },
+    "errors": {
+      "invalid_credentials": "Nome utente o password non corretti.",
+      "forbidden": "Non hai i permessi per questa operazione.",
+      "username_taken": "Questo nome utente è già in uso.",
+      "not_found": "Questo contenuto non esiste più.",
+      "file_too_large": "Il file è troppo grande.",
+      "weak_password": "La password deve avere almeno 6 caratteri.",
+      "generic": "Si è verificato un problema. Riprova."
+    },
+    "login": {
+      "title": "Accedi",
+      "description": "Docenti e studenti delle scuole partner possono accedere qui per aggiungere contenuti al sito.",
+      "setupTitle": "Crea il primo account docente",
+      "setupDescription": "Non esiste ancora nessun account. Il primo è un account docente, che potrà poi creare gli account di altri docenti e degli studenti.",
+      "setupSubmit": "Crea account",
+      "submit": "Accedi",
+      "forgot": "Hai dimenticato la password? Chiedi al tuo docente di reimpostarla."
+    },
+    "users": {
+      "displayName": "Nome visualizzato",
+      "displayNameHint": "Appare sul sito. Per gli studenti usa solo il nome di battesimo.",
+      "username": "Nome utente",
+      "usernameHint": "3–32 caratteri: lettere, numeri, punto, trattino.",
+      "password": "Password",
+      "passwordHint": "Almeno 6 caratteri.",
+      "country": "Paese",
+      "group": "Gruppo di studenti",
+      "groupCountry": "Gruppo / paese",
+      "role": "Ruolo",
+      "generate": "Genera una nuova password",
+      "create": "Crea account",
+      "new": "Nuovo account",
+      "description": "Crea gli account di studenti e docenti. Gli studenti non hanno bisogno di un indirizzo email.",
+      "empty": "Ancora nessun account",
+      "you": "tu",
+      "resetPassword": "Reimposta password",
+      "confirmReset": "Creare una nuova password per {{name}}? La vecchia password non funzionerà più.",
+      "confirmDelete": "Eliminare l'account di {{name}}? I lavori pubblicati restano sul sito.",
+      "issuedTitle": "Dati di accesso",
+      "issuedNotice": "Consegna questi dati a {{name}}. La password viene mostrata solo ora."
+    },
+    "form": {
+      "studentNotice": "Il tuo lavoro apparirà sul sito dopo l'approvazione del docente.",
+      "libraryKind": "Tipo",
+      "title": "Titolo",
+      "body": {
+        "gallery": "Didascalia",
+        "post": "Testo",
+        "library": "Descrizione o testo della storia"
+      },
+      "bodyHint": {
+        "gallery": "Descrivi il lavoro in una o due frasi.",
+        "post": "Che cosa abbiamo fatto? Che cosa abbiamo imparato?",
+        "library": "Se è una storia, scrivi qui il testo completo."
+      },
+      "phase": "Fase del progetto",
+      "noPhase": "Non legato a una fase",
+      "language": "Lingua",
+      "multilingual": "Più lingue",
+      "file": {
+        "gallery": "Immagine",
+        "post": "Immagine di copertina (facoltativa)",
+        "library": "File"
+      },
+      "currentFile": "File attuale: {{name}}. Scegli un nuovo file solo per sostituirlo.",
+      "fileHint": "Fino a {{mb}} MB.",
+      "chooseFile": "Scegli un file…",
+      "fileMissing": "Scegli un file.",
+      "privacy": "Non caricare foto in cui i volti degli studenti siano riconoscibili senza il consenso delle famiglie raccolto dalla scuola.",
+      "publish": "Pubblica",
+      "submitForReview": "Invia per l'approvazione"
+    },
+    "content": {
+      "teacherIntro": {
+        "gallery": "Disegni, foto dei modelli e altri lavori degli studenti. I tuoi caricamenti vengono pubblicati subito.",
+        "post": "Notizie e resoconti delle attività per ogni fase del progetto.",
+        "library": "Registrazioni audio, storie, e-book e risorse."
+      },
+      "studentIntro": {
+        "gallery": "Carica i tuoi disegni e le foto dei tuoi lavori. Il docente li controllerà prima che appaiano sul sito.",
+        "post": "Racconta che cosa hai fatto nel progetto. Il docente controllerà il testo prima della pubblicazione.",
+        "library": "Aggiungi le tue registrazioni e le tue storie. Il docente le controllerà prima della pubblicazione."
+      },
+      "new": {
+        "gallery": "Aggiungi un lavoro",
+        "post": "Scrivi una notizia",
+        "library": "Aggiungi alla biblioteca"
+      },
+      "filter": "Filtra per stato",
+      "all": "Tutti",
+      "empty": "Ancora niente qui",
+      "emptyHint": {
+        "gallery": "Aggiungi il primo disegno o la prima foto.",
+        "post": "Scrivi la prima notizia.",
+        "library": "Aggiungi la prima registrazione o storia."
+      }
+    },
+    "review": {
+      "approve": "Approva",
+      "reject": "Rimanda indietro",
+      "approvePublish": "Approva e pubblica",
+      "sendBack": "Rimanda allo studente",
+      "feedback": "Nota del docente",
+      "feedbackHint": "Spiega allo studente che cosa cambiare. Vedrà questa nota.",
+      "feedbackPrompt": "Nota per lo studente (che cosa deve cambiare?)",
+      "pendingCount_one": "{{count}} contenuto in attesa di approvazione",
+      "pendingCount_other": "{{count}} contenuti in attesa di approvazione",
+      "description": "I lavori degli studenti restano qui finché un docente non li approva.",
+      "emptyTitle": "Tutto in ordine!",
+      "emptyHint": "Non ci sono contenuti in attesa di approvazione.",
+      "noFile": "Nessun file allegato"
+    },
+    "dashboard": {
+      "hello": "Ciao, {{name}}!",
+      "teacherIntro": "Gestisci il sito: approva i lavori degli studenti, aggiungi notizie e tieni aggiornate le informazioni del progetto.",
+      "studentIntro": "Condividi i tuoi lavori con i nostri partner in Türkiye e in Italia.",
+      "all": {
+        "pending": "in attesa di approvazione",
+        "approved": "contenuti pubblicati",
+        "rejected": "rimandati indietro"
+      },
+      "mine": {
+        "pending": "miei lavori in attesa",
+        "approved": "miei lavori pubblicati",
+        "rejected": "miei lavori rimandati indietro"
+      },
+      "goReview": "Controlla ora",
+      "feedbackTitle": "Note del tuo docente",
+      "quick": "Azioni rapide",
+      "actions": {
+        "gallery": "Disegni e foto",
+        "posts": "Notizie per ogni fase",
+        "library": "Registrazioni e storie",
+        "users": "Account di studenti e docenti",
+        "settings": "Scuole, docenti e date"
+      },
+      "rightsTitle": "Che cosa puoi fare",
+      "rights": {
+        "teacher": [
+          "Aggiungere contenuti pubblicati subito",
+          "Approvare o rimandare indietro i lavori degli studenti",
+          "Modificare o eliminare qualsiasi contenuto",
+          "Creare account e reimpostare password",
+          "Modificare scuole, docenti e date delle fasi"
+        ],
+        "student": [
+          "Aggiungere disegni, foto, notizie e registrazioni",
+          "Il tuo lavoro viene pubblicato dopo l'approvazione del docente",
+          "Puoi modificare o eliminare il tuo lavoro finché non è approvato",
+          "Vedere le note del tuo docente"
+        ]
+      }
+    },
+    "settings": {
+      "description": "Informazioni del progetto mostrate sul sito. Solo i docenti possono modificarle.",
+      "saved": "Salvato. Il sito è aggiornato.",
+      "calendar": "Date delle fasi",
+      "calendarHint": "Queste date appaiono nella linea del tempo della home.",
+      "year": "Anno (facoltativo)",
+      "yearHint": "Lascia vuoto per mostrare le date senza anno.",
+      "day": "Giorno",
+      "month": "Mese",
+      "location": "Città / regione",
+      "schoolRole": "Ruolo",
+      "removeSchool": "Rimuovi scuola",
+      "confirmRemoveSchool": "Rimuovere questa scuola dall'elenco?",
+      "schoolName": "Nome ufficiale della scuola",
+      "emptyHint": "Lascia vuoto per mostrare “Da aggiungere”.",
+      "addSchool": "Aggiungi scuola"
+    }
+  }
+}

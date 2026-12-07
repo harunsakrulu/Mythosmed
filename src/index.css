@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #123b5d;
+  --color-navy-deep: #0c2a44;
+  --color-sea: #277da1;
+  --color-turquoise: #48b8b0;
+  --color-sand: #e9d5b3;
+  --color-sand-light: #f3e9d7;
+  --color-ivory: #faf8f2;
+  --color-terracotta: #c96f4a;
+  --color-ink: #243447;
+
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-sans: "Manrope", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --shadow-soft: 0 1px 2px rgb(18 59 93 / 0.04), 0 8px 24px -8px rgb(18 59 93 / 0.12);
+  --shadow-lift: 0 2px 4px rgb(18 59 93 / 0.05), 0 18px 40px -12px rgb(18 59 93 / 0.22);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-ivory font-sans text-ink antialiased;
+    overflow-x: hidden;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display text-navy;
+    letter-spacing: -0.015em;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-turquoise);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+  ::selection {
+    background: var(--color-sand);
+    color: var(--color-navy);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Subtle Mediterranean wave pattern used as a section texture */
+.wave-pattern {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='24' viewBox='0 0 80 24'%3E%3Cpath d='M0 12c10 0 10-8 20-8s10 8 20 8 10-8 20-8 10 8 20 8' fill='none' stroke='%23123B5D' stroke-opacity='0.06' stroke-width='1.5'/%3E%3C/svg%3E");
+}
+.wave-pattern-light {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='24' viewBox='0 0 80 24'%3E%3Cpath d='M0 12c10 0 10-8 20-8s10 8 20 8 10-8 20-8 10 8 20 8' fill='none' stroke='%23FAF8F2' stroke-opacity='0.07' stroke-width='1.5'/%3E%3C/svg%3E");
+}
+
+/* Greek key (meander) border strip */
+.meander {
+  height: 10px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='10' viewBox='0 0 20 10'%3E%3Cpath d='M0 9h6V1h12v6h-8V4h4' fill='none' stroke='%23C96F4A' stroke-opacity='0.55' stroke-width='1.2'/%3E%3C/svg%3E");
+  background-repeat: repeat-x;
+}
+
+@keyframes bob {
+  0%, 100% { transform: translateY(0) rotate(-1deg); }
+  50% { transform: translateY(-4px) rotate(1deg); }
+}
+@keyframes dash {
+  to { stroke-dashoffset: -40; }
+}
+@keyframes drift {
+  0%, 100% { transform: translateX(0); }
+  50% { transform: translateX(-12px); }
+}
+.animate-bob { animation: bob 5s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+.animate-dash { animation: dash 3s linear infinite; }
+.animate-drift { animation: drift 9s ease-in-out infinite; }
